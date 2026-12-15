@@ -7,7 +7,7 @@ Sou bacharel em Direito e estou em transição para o desenvolvimento de softwar
 
 Hoje aprendo a programar com apoio de inteligência artificial e desenvolvo projetos próprios para estudar esse e outros problemas de educação e atendimento.
 
-## Projetos em desenvolvimento
+## Projetos
 
 ### Tutor OAB
 
@@ -17,7 +17,7 @@ Aplicativo de preparação para o Exame de Ordem. A cada resposta, o estudante r
 
 ### AI Agents SaaS
 
-Plataforma para automatizar o atendimento em clínicas odontológicas, clínicas de harmonização facial e escritórios de advocacia. Estou trabalhando na autenticação, no vínculo entre usuários e empresas e nas regras de acesso aos dados de cada organização. A integração dos agentes de IA é uma etapa futura.
+Plataforma de agentes de IA para o atendimento de clínicas odontológicas, clínicas de harmonização facial e escritórios de advocacia. Cada empresa tem seu próprio ambiente, com acesso aos dados definido por usuário.
 
 **Tecnologias** · Next.js, TypeScript, Supabase e PostgreSQL
 
